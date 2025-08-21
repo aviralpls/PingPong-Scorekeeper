@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="pingpong.css">
+    <style>
+        body {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>PING PONG SCOREKEEPER!</h1>
+    <h2><span id="p1">0</span> to <span id="p2">0</span></h2>
+    <h3>Use the buttons to keep the score!</h3>
+    <form action="till">
+        <label for="upto">Playing to: </label>
+        <input type="number" id="upto">
+    </form>
+    <br>
+    <button id="add1">+1 Player 1</button>
+    <button id="add2">+1 Player 2</button>
+    <button id="reset">Reset</button>
+
+    <script src="pingpong.js"></script>
+</body>
+
+</html>
